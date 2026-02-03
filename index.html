@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore our college campus virtually through an interactive tour. Discover our facilities, library, laboratories, and playground anytime, anywhere.">
+    <title>Virtual Campus Tour - Explore Our Campus Anytime, Anywhere</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">🎓</span>
+                <span class="logo-text">Campus Tour</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#tour" class="nav-link">Campus Tour</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Virtual Campus Tour</h1>
+                <p class="hero-subtitle">Explore Our Campus Anytime, Anywhere</p>
+                <p class="hero-description">
+                    Welcome to our virtual campus experience! Take a comprehensive tour of our state-of-the-art
+                    facilities,
+                    vibrant learning spaces, and beautiful campus grounds from the comfort of your home.
+                </p>
+                <div class="hero-buttons">
+                    <a href="walkthrough.html" class="btn btn-primary">Start Immersive Walk</a>
+                    <a href="#tour" class="btn btn-secondary">Quick Tour</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Campus Tour Section -->
+    <section id="tour" class="tour-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Explore KGiSL</h2>
+                <p class="section-subtitle">A glimpse into our state-of-the-art facilities</p>
+            </div>
+
+            <div class="tour-grid">
+                <div class="tour-card" data-location="entrance">
+                    <div class="tour-card-icon">🏛️</div>
+                    <h3 class="tour-card-title">Main Entrance</h3>
+                    <p class="tour-card-preview">Gateway to KGiSL</p>
+                    <button class="tour-card-btn">View Details</button>
+                </div>
+
+                <div class="tour-card" data-location="library">
+                    <div class="tour-card-icon">🏫</div>
+                    <h3 class="tour-card-title">Campus View</h3>
+                    <p class="tour-card-preview">Institutional landscape</p>
+                    <button class="tour-card-btn">View Details</button>
+                </div>
+
+                <div class="tour-card" data-location="laboratory">
+                    <div class="tour-card-icon">�</div>
+                    <h3 class="tour-card-title">Academic Block</h3>
+                    <p class="tour-card-preview">Where genius is co-kreated</p>
+                    <button class="tour-card-btn">View Details</button>
+                </div>
+
+                <div class="tour-card" data-location="playground">
+                    <div class="tour-card-icon">🤝</div>
+                    <h3 class="tour-card-title">Student Life</h3>
+                    <p class="tour-card-preview">Collective growth & joy</p>
+                    <button class="tour-card-btn">View Details</button>
+                </div>
+
+                <div class="tour-card" data-location="hostel">
+                    <div class="tour-card-icon">🏠</div>
+                    <h3 class="tour-card-title">Hostel Life</h3>
+                    <p class="tour-card-preview">Home away from home</p>
+                    <button class="tour-card-btn">View Details</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Detail Modal -->
+    <div class="modal" id="locationModal">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body">
+                <div class="modal-image-container">
+                    <img id="modalImage" src="" alt="" class="modal-image">
+                </div>
+                <div class="modal-info">
+                    <h3 id="modalTitle" class="modal-title"></h3>
+                    <p id="modalDescription" class="modal-description"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Campus Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About Our Campus</h2>
+                    <p class="about-paragraph">
+                        Our institution stands as a beacon of academic excellence and innovation. Established with a
+                        vision
+                        to nurture young minds and shape future leaders, we provide a holistic educational experience
+                        that
+                        combines rigorous academics with character development.
+                    </p>
+                    <p class="about-paragraph">
+                        Spread across acres of lush greenery, our campus offers state-of-the-art facilities, modern
+                        infrastructure, and a vibrant learning environment that encourages creativity, critical
+                        thinking,
+                        and collaboration.
+                    </p>
+
+                    <div class="mission-vision">
+                        <div class="mv-card">
+                            <div class="mv-icon">🎯</div>
+                            <h3 class="mv-title">Our Mission</h3>
+                            <p class="mv-text">
+                                To provide quality education that empowers students with knowledge, skills, and values
+                                necessary to excel in their chosen fields and contribute positively to society.
+                            </p>
+                        </div>
+
+                        <div class="mv-card">
+                            <div class="mv-icon">👁️</div>
+                            <h3 class="mv-title">Our Vision</h3>
+                            <p class="mv-text">
+                                To be a leading educational institution recognized for academic excellence, innovative
+                                research, and producing graduates who are ethical, skilled, and globally competitive.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">5000+</div>
+                        <div class="stat-label">Students</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">200+</div>
+                        <div class="stat-label">Faculty Members</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Programs</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">25+</div>
+                        <div class="stat-label">Years of Excellence</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Campus Gallery</h2>
+                <p class="section-subtitle">A glimpse into our vibrant campus life</p>
+            </div>
+
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Gallery images will be inserted here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">We'd love to hear from you</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">📍</div>
+                        <h3 class="contact-card-title">Address</h3>
+                        <p class="contact-card-text">
+                            123 University Avenue<br>
+                            Education District<br>
+                            City, State 560001
+                        </p>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">📧</div>
+                        <h3 class="contact-card-title">Email</h3>
+                        <p class="contact-card-text">
+                            info@campus.edu<br>
+                            admissions@campus.edu
+                        </p>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">📞</div>
+                        <h3 class="contact-card-title">Phone</h3>
+                        <p class="contact-card-text">
+                            +1 (555) 123-4567<br>
+                            +1 (555) 765-4321
+                        </p>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">🏠</div>
+                        <h3 class="contact-card-title">Hostel Office</h3>
+                        <p class="contact-card-text">
+                            Main Hostel Block<br>
+                            KGiSL Campus<br>
+                            Phone: +1 (555) 999-0000
+                        </p>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Your Name</label>
+                            <input type="text" id="name" name="name" class="form-input" placeholder="John Doe" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">Your Email</label>
+                            <input type="email" id="email" name="email" class="form-input"
+                                placeholder="john@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" class="form-label">Your Message</label>
+                            <textarea id="message" name="message" class="form-textarea" rows="5"
+                                placeholder="Write your message here..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    </form>
+                    <div class="form-success" id="formSuccess">
+                        <span class="success-icon">✓</span>
+                        <p>Thank you! Your message has been sent successfully.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">Campus Tour</h3>
+                    <p class="footer-text">
+                        Empowering minds, shaping futures. Experience excellence in education.
+                    </p>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#tour">Campus Tour</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                        <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Virtual Campus Tour. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

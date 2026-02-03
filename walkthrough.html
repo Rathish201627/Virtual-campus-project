@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Immersive First-Person Virtual Campus Walk of KGiSL Institute of Technology.">
+    <title>Immersive Campus Walk - KGiSL</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="walkthrough.css">
+</head>
+
+<body>
+    <!-- Start/Intro Overlay -->
+    <div id="intro-overlay" class="overlay">
+        <div class="intro-content">
+            <h1 class="intro-title">KGiSL Institute of Technology</h1>
+            <p class="intro-subtitle">Immersive Virtual Walkthrough</p>
+            <button id="start-walk" class="btn-start">Enter Campus</button>
+            <p class="intro-hint">Click to begin your journey at the Main Gate</p>
+        </div>
+    </div>
+
+    <!-- Main Viewport -->
+    <main id="viewport" class="viewport">
+        <!-- Background Backgrounds for Crossfade -->
+        <div id="bg-layer-1" class="bg-layer active"></div>
+        <div id="bg-layer-2" class="bg-layer"></div>
+
+        <!-- Immersion Overlay Gradient -->
+        <div class="immersion-gradient"></div>
+
+        <!-- HUD: Location Info -->
+        <div class="hud-top">
+            <div class="location-tag">
+                <span class="pulse-dot"></span>
+                <h2 id="current-location-name">Main Gate</h2>
+            </div>
+            <button id="fullscreen-btn" title="Toggle Fullscreen">⛶</button>
+        </div>
+
+        <div class="hud-bottom">
+            <div class="info-panel">
+                <p id="location-description">Welcome to KGiSL Institute of Technology. Use the arrows to begin your
+                    walkthrough.</p>
+                <div class="info-actions">
+                    <button id="info-btn" class="icon-btn" title="More Info">ⓘ</button>
+                    <button id="audio-btn" class="icon-btn" title="Mute/Unmute">🔊</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation Controls -->
+        <div class="nav-controls">
+            <button id="nav-forward" class="nav-btn forward" title="Walk Forward">
+                <span class="arrow">↑</span>
+            </button>
+            <div class="lateral-controls">
+                <button id="nav-left" class="nav-btn side" title="Turn Left">
+                    <span class="arrow">←</span>
+                </button>
+                <button id="nav-back" class="nav-btn back" title="Walk Back">
+                    <span class="arrow">↓</span>
+                </button>
+                <button id="nav-right" class="nav-btn side" title="Turn Right">
+                    <span class="arrow">→</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mini Map -->
+        <div class="mini-map-container">
+            <div class="mini-map">
+                <img src="https://api.placeholder.com/200/200" alt="Map" id="map-img">
+                <div id="map-indicator" class="map-indicator"></div>
+            </div>
+            <span class="map-label">Campus Map</span>
+        </div>
+
+        <!-- Detail Modal -->
+        <div id="detail-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <h3 id="modal-title">Location Details</h3>
+                <div id="modal-body"></div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Ambience Audio -->
+    <audio id="ambience-audio" loop>
+        <source src="https://assets.mixkit.co/sfx/preview/mixkit-birds-in-the-park-loop-2439.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="walkthrough.js"></script>
+</body>
+
+</html>
